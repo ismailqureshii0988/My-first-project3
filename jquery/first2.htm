@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>jQuery its first</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <style>
+         body {
+      font-family: Arial;
+      background: #eef2f7;
+      padding: 20px;
+    }
+
+    
+    #myanimation {
+      width: 600px;
+      margin: auto;
+      text-align: center;
+      padding: 30px;
+      font-size: 24px;
+      color: rgb(157, 157, 157);
+      border-radius: 15px;
+      background: linear-gradient(to right, #6a5af9, #8c4ef8);
+      box-shadow: 0px 4px 20px #727272;
+    }
+
+     button {
+      padding: 8px 18px;
+      border: none;
+      color: rgb(122, 122, 122);
+      border-radius: 8px;
+      cursor: pointer;
+      margin-right: 8px;
+      margin-top: 10px;
+      font-size: 14px;
+      margin: 50px;
+
+    }
+
+    .gry{
+         background: #222121;
+    }
+    .blue{
+        background: #8c7fff;
+    }
+     
+    .skyblue{
+        background: #7fdbff;
+    }
+    
+    .orange { background:#f6c23e; }
+    .brown { background:#8b5a2b; }
+    .purple { background:#9b59b6; }
+
+     #myImage {
+      width: 120px;
+      border-radius: 10px;
+      margin-top: 10px;
+    }
+
+    #colorBox {
+      width: 100px;
+      height: 100px;
+      background: #6c6e70;
+      margin-top: 20px;
+    }
+
+    .yellowClass {
+      color: yellow;
+      padding: 10px;
+    }
+ </style>
+</head>
+<body>
+   <div class="box" id="myanimation">This is My Animation</div> 
+
+   <br><br>
+
+   <button class="gry" id="hideBtn">Hide</button>
+   <button class="blue" id="showBtn">show</button>
+    <button class="Skyblue" id="toggleBtn">Toggle</button>
+
+    <button class="yellow" id="zoomBtn">Zoom In</button>
+    <button class="light" id="zoomBtn2">Zoom Out</button>
+    <button class="aqua" id="zoomtogglerBtn">Toggle</button>
+
+     <button class="orange" id="slideUpBtn">Slide Up</button>
+  <button class="orange" id="slideDownBtn">Slide Down</button>
+  <button class="brown" id="slideToggleBtn">Slide Toggle</button>
+
+  <br><br>
+
+   <p id="p1">Hello World!</p>
+  <button class="red" id="changeTextBtn">Change Text</button>
+  
+   <p id="boldText"><b>Bold text</b></p>
+  <button class="purple" id="changeHtmlBtn">Change HTML</button>
+
+  <br><br>
+
+   <input type="text" id="nameField" placeholder="Enter name">
+  <button class="blue" id="getValueBtn">Get Value</button>
+
+  <br><br>
+
+  <img id="myImage" src="../b1c63cea7d61388994f79fdbd8fd3a51.jpg">
+  <br>
+  <button class="green" id="changeImageBtn">Change Image</button>
+
+  <br><br>
+
+  <p id="helloText">Hello</p>
+  <button class="orange" id="addClassBtn">Add Class</button>
+
+  <br><br>
+
+
+  <button class="blue" id="addItemBtn">Add Item</button>
+  <ul id="myList"></ul>
+
+  
+  <div id="colorBox"></div>
+
+  <script>
+
+    $("#hideBtn").click(() => $("#myanimation").hide());
+    $("#showBtn").click(() => $("#myanimation").show());
+    $("#toggleBtn").click(() => $("#myanimation").toggle());
+
+    $("#zoomBtn").click(()=> $("#myanimation").ZoomIn());
+     $("#zoomBtn2").click(()=> $("#myanimation").ZoomOut());
+      $("#zoomtogglerBtn").click(()=> $("#myanimation").Toggle());
+
+     
+  $("#slideUpBtn").click(() => $("#myanimation").slideUp());
+  $("#slideDownBtn").click(() => $("#myanimation").slideDown());
+  $("#slideToggleBtn").click(() => $("#myanimation").slideToggle());
+ 
+
+  $("#changeTextBtn").click(() => $("#p1").text("Text Changed!"));
+
+   $("#changeHtmlBtn").click(() => $("#boldText").html("<i>New italic HTML text</i>"));
+
+  $("#getValueBtn").click(() => {
+    let name = $("#nameField").val();
+    alert("You entered: " + name);
+  });
+
+   
+  $("#changeImageBtn").click(() => {
+    $("#myImage").attr("src", "jquery/72d06ab6-e992-4a27-8fcb-a6288261bf25.png");
+  });
+
+  
+  $("#addClassBtn").click(() => {
+    $("#helloText").addClass("yellowClass");
+  });
+
+  
+  $("#addItemBtn").click(() => {
+    $("#myList").append("<li>New item added!</li>");
+  });
+  
+
+
+
+
+  </script>
+
+
+
+
+</body>
+</html>

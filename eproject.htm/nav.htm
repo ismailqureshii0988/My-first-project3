@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Masala Website Navbar</title>
+  <style>
+    /* --- Reset & Body --- */
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background-color: #fff8f0;
+    }
+
+    /* --- Navbar Container --- */
+    .navbar {
+      background-color: #d32f2f; /* Spicy red */
+      padding: 15px 0;
+      display: flex;
+      justify-content: center; /* Center items horizontally */
+      align-items: center;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    }
+
+    /* --- Navbar Links --- */
+    .navbar ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      gap: 40px; /* spacing between links */
+    }
+
+    .navbar li {
+      display: inline;
+    }
+
+    .navbar a {
+      text-decoration: none;
+      color: white;
+      font-weight: 600;
+      font-size: 18px;
+      transition: color 0.3s, transform 0.2s;
+    }
+
+    /* --- Hover Effect --- */
+    .navbar a:hover {
+      color: #ffd54f; /* turmeric yellow */
+      transform: scale(1.1);
+    }
+
+    /* --- Responsive Design --- */
+    @media (max-width: 600px) {
+      .navbar ul {
+        flex-direction: column;
+        gap: 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- --- Navbar --- -->
+  <nav class="navbar">
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Our Management</a></li>
+      <li><a href="#">Shop</a></li>
+      <li><a href="#">Contact Us</a></li>
+    </ul>
+  </nav>
+</body>
+</html>

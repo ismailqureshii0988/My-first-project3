@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Website Layout</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+    header, footer {
+      background-color: #333;
+      color: white;
+      padding: 1rem;
+      text-align: center;
+    }
+    nav {
+      background-color: #555;
+      padding: 1rem;
+      color: white;
+    }
+    main {
+      display: flex;
+      flex: 1;
+    }
+    article {
+      flex: 3;
+      padding: 1rem;
+      background: #f4f4f4;
+    }
+    aside {
+      flex: 1;
+      padding: 1rem;
+      background: #ddd;
+    }
+    footer {
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>My Website</h1>
+  </header>
+
+  <nav>
+    <a href="#" style="color:white; margin-right: 15px;">Home<i class="fa-regular fa-house"></i></a>
+    <a href="#" style="color:white;">Contuct <a href="#"><i class="fa-regular fa-circle-user"></i></a>
+  </nav>
+
+  <main>
+    <article>
+      <h2>Main Content</h2>
+      <p>This is the main area where content goes.</p>
+    </article>
+    <aside>
+      <h3>Sidebar</h3>
+      <p>Additional links or info here.</p>
+    </aside>
+  </main>
+
+  <footer>
+    <p>© 2025 My Website</p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Simple Box Hover</title>
+  <style>
+    :root{
+      --bg: #f3f6fb;
+      --box: #ffffff;
+      --accent: #5b9cff;
+    }
+
+    html,body{
+      height:100%;
+      margin:0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background: var(--bg);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+    }
+
+    .card {
+      width: 260px;
+      height: 160px;
+      background: var(--box);
+      border-radius: 12px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      box-shadow: 0 6px 18px rgba(19, 32, 56, 0.08);
+      transition: transform 220ms cubic-bezier(.2,.9,.3,1), box-shadow 220ms, background-color 220ms;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .card:hover {
+      transform: translateY(-10px) scale(1.03);
+      box-shadow: 0 18px 40px rgba(19, 32, 56, 0.18);
+      background: linear-gradient(135deg, #ffffff 0%, #f7fbff 100%);
+    }
+
+    .label {
+      text-align:center;
+      color: #0f1724;
+      font-weight: 600;
+      letter-spacing: .2px;
+    }
+  </style>
+</head>
+<body>
+  <div class="card" tabindex="0" aria-label="Interactive box">
+    <div class="label">Hover me</div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>jQuery Animation Demo</title>
+
+  
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+  <style>
+    body {
+      font-family: Arial;
+      background: #eef2f7;
+      padding: 20px;
+    }
+
+    
+    #myanimation {
+      width: 600px;
+      margin: auto;
+      text-align: center;
+      padding: 30px;
+      font-size: 24px;
+      color: white;
+      border-radius: 15px;
+      background: linear-gradient(to right, #6a5af9, #8c4ef8);
+      box-shadow: 0px 4px 20px #ccc;
+    }
+
+    button {
+      padding: 8px 18px;
+      border: none;
+      color: white;
+      border-radius: 8px;
+      cursor: pointer;
+      margin-right: 6px;
+      margin-top: 8px;
+      font-size: 14px;
+    }
+
+    .red { background:#ff4d4d; }
+    .green { background:#1cc88a; }
+    .blue { background:#36b9cc; }
+    .orange { background:#f6c23e; }
+    .brown { background:#8b5a2b; }
+    .purple { background:#9b59b6; }
+
+    #myImage {
+      width: 120px;
+      border-radius: 10px;
+      margin-top: 10px;
+    }
+
+    #colorBox {
+      width: 100px;
+      height: 100px;
+      background: #a4d4f5;
+      margin-top: 20px;
+    }
+
+    .yellowClass {
+      background: yellow;
+      padding: 10px;
+    }
+  </style>
+
+</head>
+<body>
+
+  <div class="box" id="myanimation">This is my animation box</div>
+
+  <br><br>
+
+
+  <button class="red" id="hideBtn">Hide</button>
+  <button class="green" id="showBtn">Show</button>
+  <button class="blue" id="toggleBtn">Toggle</button>
+
+  <button class="blue" id="fadeInBtn">Fade In</button>
+  <button class="red" id="fadeOutBtn">Fade Out</button>
+  <button class="purple" id="fadeToggleBtn">Fade Toggle</button>
+
+  <button class="orange" id="slideUpBtn">Slide Up</button>
+  <button class="orange" id="slideDownBtn">Slide Down</button>
+  <button class="brown" id="slideToggleBtn">Slide Toggle</button>
+
+  <br><br>
+
+
+  <p id="p1">Hello World!</p>
+  <button class="red" id="changeTextBtn">Change Text</button>
+
+  
+  <p id="boldText"><b>Bold text</b></p>
+  <button class="purple" id="changeHtmlBtn">Change HTML</button>
+
+  <br><br>
+
+ 
+  <input type="text" id="nameField" placeholder="Enter name">
+  <button class="blue" id="getValueBtn">Get Value</button>
+
+  <br><br>
+
+  
+  <img id="myImage" src="https://picsum.photos/150/100">
+  <br>
+  <button class="green" id="changeImageBtn">Change Image</button>
+
+  <br><br>
+
+  <p id="helloText">Hello</p>
+  <button class="orange" id="addClassBtn">Add Class</button>
+
+  <br><br>
+
+
+  <button class="blue" id="addItemBtn">Add Item</button>
+  <ul id="myList"></ul>
+
+  
+  <div id="colorBox"></div>
+
+<script>
+
+  
+  $("#hideBtn").click(() => $("#myanimation").hide());
+  $("#showBtn").click(() => $("#myanimation").show());
+  $("#toggleBtn").click(() => $("#myanimation").toggle());
+
+  $("#fadeInBtn").click(() => $("#myanimation").fadeIn());
+  $("#fadeOutBtn").click(() => $("#myanimation").fadeOut());
+  $("#fadeToggleBtn").click(() => $("#myanimation").fadeToggle());
+
+  $("#slideUpBtn").click(() => $("#box").slideUp());
+  $("#slideDownBtn").click(() => $("#box").slideDown());
+  $("#slideToggleBtn").click(() => $("#box").slideToggle());
+
+ 
+  $("#changeTextBtn").click(() => $("#p1").text("Text Changed!"));
+
+  
+ 
+  $("#changeTextBtn").click(() => $("#p1").text("Text Changed!"));
+
+
+  
+  $("#changeImageBtn").click(() => {
+    $("#myImage").attr("src", "https://picsum.photos/200/150?random");
+  });
+
+  
+  $("#addClassBtn").click(() => {
+    $("#helloText").addClass("yellowClass");
+  });
+
+  
+  $("#addItemBtn").click(() => {
+    $("#myList").append("<li>New item added!</li>");
+  });
+
+</script>
+
+</body>
+</html>

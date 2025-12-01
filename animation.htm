@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        @keyframes myanm1{
+            0%{background-color: rgb(84, 121, 108); left: 0px;top: 0px;}
+            25%{background-color: aqua;left: 200px;top: 0px;}
+            50%{background-color: rgb(228, 151, 151);left: 200px;top: 200px;}
+            75%{background-color: rgb(182, 135, 226);left: 0px;top: 200px;}
+            100%{background-color: cadetblue;left: 0px;top: 0px;}
+        }
+        @keyframes myanm{
+            from{background-color: rgb(158, 124, 124);}
+            to{background-color: rgb(204, 172, 119);}
+
+        }
+        #div1{
+            position: relative;
+            width: 200px;
+            height: 200px;
+            background-color: rgb(153, 184, 122);
+            animation-name: myanm1;
+            animation-duration: 10s;
+            animation-iteration-count: 1;
+            animation-delay: 3s;
+        }
+        #div2{
+            width: 200px;
+            height: 200px;
+            background-color: rgb(126, 128, 0);
+            animation-name: myanm;
+            animation-duration: 3s;
+            animation-iteration-count: 1;
+            animation-delay: 3s;
+        }
+    </style>
+</head>
+<body>
+    <div id="div1">
+        <h1>Animation</h1>
+    </div><br><br><br><br><br><br><br><br><br><br><br><br>
+    <div id="div2"></div>
+</body>
+</html>
